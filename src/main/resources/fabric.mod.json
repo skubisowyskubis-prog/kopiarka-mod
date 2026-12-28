@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "kopiarka",
+  "version": "1.0.0",
+  "name": "Kopiarka",
+  "description": "Wizualna kopiarka widoczna tylko dla Ciebie",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.kopiarka.KopiarkaClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "java": ">=21", "fabric-api": "*" }
+}
